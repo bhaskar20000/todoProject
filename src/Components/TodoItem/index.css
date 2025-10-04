@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+*{
+  box-sizing: border-box;
+  font-family: "Roboto";
+}
+
+@media screen and (max-width:768px) {
+  .listitem-container{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    width:100%;
+    justify-content:space-between;
+    
+  }
+
+  .checkbox-container{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    width:10%;
+  }
+  
+
+  .checkboxElement{
+    width:100%;
+  }
+
+  .icon-container{
+    display: flex;
+    justify-content:center;
+    align-items:center;
+  }
+
+  .icon{
+    font-size: 15px;
+    color:rgb(139, 139, 230);
+  }
+
+  .label{
+    font-size: 15px;
+    min-width:80%;
+    max-width:80%;
+    text-align: left;
+  }
+
+  .line{
+    text-decoration:line-through;
+  }
+}
+
+@media screen and (min-width:769px) {
+  .listitem-container{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    width:80%;
+    justify-content:space-between;
+  }
+
+  .checkbox-container{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+  }
+  
+
+  .checkboxElement{
+    height:20px;
+    margin-top:8px;
+    margin-right:10px;
+    background-color:rgb(97, 97, 217);
+  }
+
+  .icon{
+    font-size: 15px;
+    color:rgb(139, 139, 230);
+  }
+
+  .label{
+    font-size: 20px;
+  }
+
+  .line{
+    text-decoration:line-through;
+  }
+
+}
