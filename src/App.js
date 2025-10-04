@@ -56,20 +56,25 @@ const App = () => {
       method: "DELETE",
     };
 
-    await fetch("https://todoapp-1-wnql.onrender.com/delete", deleteOptions);
+    const deleteResponse = await fetch(
+      "https://todoapp-1-wnql.onrender.com/todos/delete",
+      deleteOptions
+    );
 
-    const options = {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        Accept: "application/json",
-      },
-      body: JSON.stringify(requestObj),
-    };
-    try {
-      await fetch("https://todoapp-1-wnql.onrender.com/todos/save", options);
-    } catch (e) {
-      console.log(e.message);
+    if (deleteResponse) {
+      const options = {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify(requestObj),
+      };
+      try {
+        await fetch("https://todoapp-1-wnql.onrender.com/todos/save", options);
+      } catch (e) {
+        console.log(e.message);
+      }
     }
   };
 
