@@ -15,10 +15,7 @@ const App = () => {
         method: "GET",
       };
 
-      const getResponse = await fetch(
-        "https://todoapp-1-wnql.onrender.com/todos",
-        options
-      );
+      const getResponse = await fetch("http://localhost:5000/todos", options);
       const actualResponse = await getResponse.json();
       updateTodo(actualResponse);
     };
@@ -57,7 +54,7 @@ const App = () => {
     };
 
     const deleteResponse = await fetch(
-      "https://todoapp-1-wnql.onrender.com/todos/delete",
+      "http://localhost:5000/todos/delete",
       deleteOptions
     );
 
@@ -71,7 +68,7 @@ const App = () => {
         body: JSON.stringify(requestObj),
       };
       try {
-        await fetch("https://todoapp-1-wnql.onrender.com/todos/save", options);
+        await fetch("http://localhost:5000/todos/save", options);
       } catch (e) {
         console.log(e.message);
       }

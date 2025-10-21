@@ -153,6 +153,7 @@
     border-color: rgb(139, 139, 230);
     border-radius:5px;
     color:#3636da;
+    padding:15px;
   }
 
   .button-element{
@@ -214,7 +215,7 @@
     transition:ease-in-out 0.2s;
     color:#3636da;
     font-weight:600;
-    margin-top:22px;
+    margin-top:32px;
     margin-left:49vw;
   }
 
